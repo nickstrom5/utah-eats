@@ -2,18 +2,15 @@
 <html lang="en" data-base="/utah-eats">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YfPxYBJDc639ac4gHFGjFpJLVatKf6JcrBZeF/tuACM='; style-src 'sha256-wLye5lgC35y9srlzSlQQ9AJEAEC5d+ZHeLynVUl4WQM='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-K3BqXXs+oE3wQG3Q9Ss8AGFYmeLz6KAZ4gdY7wGWwU8='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beehive Eats: Utah Restaurants, Pastrami Burgers &amp; Pie</title>
-<meta name="description" content="Salt Lake classics, red rock country, pastrami burgers and pie stops: a free iPhone and iPad guide to 6,168 Utah restaurants, with MICHELIN honors.">
+<meta name="description" content="Salt Lake classics, red rock country, pastrami burgers and pie stops: a free guide to 6,168 Utah restaurants, with MICHELIN and James Beard honors.">
 <link rel="canonical" href="https://nickstrom5.github.io/utah-eats/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#071d49">
-<!-- Smart App Banner: once the App Store Connect record exists, replace APP_ID with the numeric Apple ID and uncomment.
-<meta name="apple-itunes-app" content="app-id=APP_ID">
--->
 <meta property="og:title" content="Beehive Eats: Utah Restaurants, Pastrami Burgers &amp; Pie">
-<meta property="og:description" content="Salt Lake classics, red rock country, pastrami burgers and pie stops: a free iPhone and iPad guide to 6,168 Utah restaurants, with MICHELIN honors.">
+<meta property="og:description" content="Salt Lake classics, red rock country, pastrami burgers and pie stops: a free guide to 6,168 Utah restaurants, with MICHELIN and James Beard honors.">
 <meta property="og:url" content="https://nickstrom5.github.io/utah-eats/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Beehive Eats">
@@ -24,7 +21,7 @@
 <meta property="og:image:alt" content="Beehive Eats: Pastrami burgers, pie &amp; red rock. Utah restaurants, with hand-checked Salt Lake classics, red rock country stops, pastrami burgers and pie.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Beehive Eats: Utah Restaurants, Pastrami Burgers &amp; Pie">
-<meta name="twitter:description" content="Salt Lake classics, red rock country, pastrami burgers and pie stops: a free iPhone and iPad guide to 6,168 Utah restaurants, with MICHELIN honors.">
+<meta name="twitter:description" content="Salt Lake classics, red rock country, pastrami burgers and pie stops: a free guide to 6,168 Utah restaurants, with MICHELIN and James Beard honors.">
 <meta name="twitter:image" content="https://nickstrom5.github.io/utah-eats/og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071D49'/%3E%3Crect x='13.1' y='14.7' width='2.9' height='19.8' fill='%23FFB81D'/%3E%3Crect x='16.6' y='10.9' width='2.9' height='23.7' fill='%23FFB81D'/%3E%3Crect x='20.0' y='12.8' width='2.9' height='21.8' fill='%23FFB81D'/%3E%3Crect x='23.5' y='9.0' width='2.9' height='25.6' fill='%23FFB81D'/%3E%3Crect x='26.9' y='12.2' width='2.9' height='22.4' fill='%23FFB81D'/%3E%3Crect x='30.4' y='9.6' width='2.9' height='25.0' fill='%23FFB81D'/%3E%3Crect x='33.9' y='15.4' width='2.9' height='19.2' fill='%23FFB81D'/%3E%3Cpolygon points='10.9,26.9 40.3,26.9 37.4,48.6 13.8,48.6' fill='%23AA0200'/%3E%3Crect x='39.7' y='41.0' width='13.4' height='9.0' fill='%23F7F3EA'/%3E%3Cellipse cx='46.4' cy='49.6' rx='6.7' ry='3.5' fill='%23F7F3EA'/%3E%3Cellipse cx='46.4' cy='41.3' rx='6.7' ry='3.5' fill='%23EE8C78'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="/utah-eats/favicon-32.png">
@@ -87,10 +84,6 @@
   .step { display: flex; gap: 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .step .n { flex: 0 0 32px; height: 32px; border-radius: 50%; background: var(--orange); color: var(--on-orange); font-weight: 800; display: grid; place-items: center; }
   .step p { margin: 4px 0 0; color: var(--ink2); }
-  .shots { display: flex; gap: 14px; overflow-x: auto; margin: 0 -20px; padding: 4px 20px 14px; scroll-snap-type: x proximity; list-style: none; }
-  .shots li { flex: 0 0 auto; width: 210px; scroll-snap-align: start; }
-  .shots img { display: block; width: 210px; height: auto; border-radius: 24px; border: 1px solid var(--rule); background: var(--surface2); }
-  .shots p { font-size: 14px; color: var(--muted); margin: 8px 2px 0; }
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .card h3 { font: 400 19px/1.1 var(--head-font); letter-spacing: .01em; }
@@ -170,26 +163,6 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "MobileApplication",
-   "@id": "https://nickstrom5.github.io/utah-eats/#app",
-   "name": "Beehive Eats: Utah Restaurants",
-   "alternateName": [
-    "Beehive Eats",
-    "Beehive Eats: Pastrami Burgers, Pie \u0026 Red Rock"
-   ],
-   "description": "A free guide to 6,168 Utah restaurants, with hand-checked lists of Salt Lake classics, red rock country stops, pastrami burgers and fry sauce, Pacific Islander kitchens, Park City's Main Street and pie stops, and 20 MICHELIN and James Beard honorees. Sort by distance, open Apple Maps' live place card for hours and photos, and save places for your next trip.",
-   "url": "https://nickstrom5.github.io/utah-eats/",
-   "image": "https://nickstrom5.github.io/utah-eats/og.png",
-   "operatingSystem": "iOS, iPadOS",
-   "applicationCategory": "TravelApplication",
-   "applicationSubCategory": "Food \u0026 Drink",
-   "inLanguage": "en",
-   "publisher": {
-    "@id": "https://nickstrom5.github.io/utah-eats/#org"
-   },
-   "screenshot": "https://nickstrom5.github.io/utah-eats/img/screen-home.png"
-  },
-  {
    "@type": "Organization",
    "@id": "https://nickstrom5.github.io/utah-eats/#org",
    "name": "Beehive Eats",
@@ -218,10 +191,8 @@
    "@type": "WebSite",
    "@id": "https://nickstrom5.github.io/utah-eats/#website",
    "name": "Beehive Eats",
-   "alternateName": [
-    "Beehive Eats app"
-   ],
    "url": "https://nickstrom5.github.io/utah-eats/",
+   "description": "A free guide to 6,168 Utah restaurants, with hand-checked lists of Salt Lake classics, red rock country stops, pastrami burgers and fry sauce, Pacific Islander kitchens, Park City's Main Street and pie stops, and 20 MICHELIN and James Beard honorees.",
    "inLanguage": "en",
    "publisher": {
     "@id": "https://nickstrom5.github.io/utah-eats/#org"
@@ -241,7 +212,7 @@
    "name": "Is Beehive Eats free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Completely: no price, no ads, no in-app purchases and no account to create. It's an iPhone and iPad app on its way to the App Store, with no Android version yet; until it's out, the web search here works in any browser."
+    "text": "Completely: no price, no ads and no account to create. It's a website, so it works in any browser, on any phone or computer. The same guide is in Eats Ranked for iPhone and iPad, coming soon to the App Store."
    }
   },
   {
@@ -265,7 +236,7 @@
    "name": "How do I check a Utah restaurant's inspection?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Each of Utah's 13 local health departments inspects its own restaurants and publishes its reports only in its own search, and none posts a letter grade. So the app shows no inspection results: each place links to the list of health departments, and we compute no grade."
+    "text": "Each of Utah's 13 local health departments inspects its own restaurants and publishes its reports only in its own search, and none posts a letter grade. So this site shows no inspection results: each place links to the list of health departments, and we compute no grade."
    }
   },
   {
@@ -273,7 +244,7 @@
    "name": "Does it show which places serve alcohol?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Utah's Department of Alcoholic Beverage Services licenses the bars and restaurants that pour alcohol, but publishes no list we may read, so the app doesn't say either way."
+    "text": "No. Utah's Department of Alcoholic Beverage Services licenses the bars and restaurants that pour alcohol, but publishes no list we may read, so this site doesn't say either way."
    }
   },
   {
@@ -281,7 +252,7 @@
    "name": "Does it show ratings and reviews?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Not from us. Tapping a place opens Apple Maps' own card inside the app, with Apple's current ratings, hours, photos and directions. None of our lists is sorted by anyone's rating."
+    "text": "Not from us. In the web search, each place links to Apple Maps, which has Apple's current ratings, hours, photos and directions. None of our lists is sorted by anyone's rating."
    }
   },
   {
@@ -289,7 +260,7 @@
    "name": "Does it need my location?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Location only matters for putting the nearest places first. If you share it, it stays on your iPhone or iPad and never reaches us, and the app works fine without it. On this website, Near me reads your location inside your browser and nowhere else."
+    "text": "No. Location only matters for putting the nearest places first, and the search works fine without it. If you share it, Near me reads your location inside your browser and nowhere else; it never reaches us."
    }
   },
   {
@@ -320,11 +291,11 @@
   <div class="stripes" aria-hidden="true"><svg viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><rect width="1200" height="24" fill="#faf7f0"/><polygon points="0,19 94,9 187,19 281,4 374,19 468,0 562,19 655,5 749,19 842,10 936,19" fill="#071d49"/><rect x="1010" y="5" width="96" height="14" fill="#b5451b"/><ellipse cx="1058" cy="19" rx="27" ry="11" fill="#faf7f0"/><rect x="0" y="19" width="1200" height="5" fill="#aa0200"/></svg></div>
   <main id="main">
   <section class="hero">
-    <p class="kicker">Beehive Eats: Pastrami burgers, pie & red rock for iPhone and iPad</p>
+    <p class="kicker">Beehive Eats: Pastrami burgers, pie & red rock</p>
     <h1>Utah restaurants, pastrami burgers to pie</h1>
     <p class="lede">Looking for a pastrami burger with fry sauce, a classic Salt Lake dining room, dinner in Torrey after Capitol Reef or a slice of pie on the way to Zion? Beehive Eats starts with lists we checked place by place, adds the MICHELIN and James Beard honorees, and maps 6,168 restaurants, cafés, bars and bakeries in 199 Utah towns.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Beehive%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a><a class="btn btn-ghost" href="/utah-eats/explore/">Search on the web</a><span class="pill store-note">No charge, no ads, no sign-in. The App Store release is on its way.</span></div>
-    <ul class="stats" aria-label="What's in the app">
+    <div class="cta-row"><a class="btn" href="/utah-eats/explore/">Search Utah restaurants</a><span class="pill">No charge, no ads, no sign-in. Also in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, coming soon to the App Store.</span></div>
+    <ul class="stats" aria-label="What's in the guide">
       <li><b>64</b><span>hand-checked places</span></li>
       <li><b>20</b><span>MICHELIN &amp; James Beard honorees</span></li>
       <li><b>199</b><span>Utah towns</span></li>
@@ -345,16 +316,9 @@
       <li class="step"><div class="n" aria-hidden="true">3</div><div><h3>Head out.</h3><p>Check today's hours and photos on Apple Maps' card, call ahead, get directions, or save the place for the next trip.</p></div></li>
     </ol>
   </section>
-
-  <section id="screens">
-    <h2>Inside the app</h2>
-    <ul class="shots" tabindex="0" aria-label="Beehive Eats app screenshots">
-      <li><picture><source srcset="/utah-eats/img/screen-home.webp" type="image/webp"><img src="/utah-eats/img/screen-home.png" alt="The Beehive Eats home screen: a search box and guide cards for Salt Lake Classics, Red Rock Country, Pastrami Burgers &amp; Fry Sauce and more, each with its count of places." width="480" height="1043" loading="lazy" decoding="async"></picture><p>A guide for each Utah craving.</p></li><li><picture><source srcset="/utah-eats/img/screen-classics.webp" type="image/webp"><img src="/utah-eats/img/screen-classics.png" alt="The hand-checked Salt Lake classics list in Beehive Eats, nearest first, with each place&#x27;s town and distance." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Salt Lake classics nearest you.</p></li><li><picture><source srcset="/utah-eats/img/screen-detail.webp" type="image/webp"><img src="/utah-eats/img/screen-detail.png" alt="Feldman&#x27;s Deli in Beehive Eats: its address, Bib Gourmand and Salt Lake classic tags, a button for Apple Maps&#x27; ratings, hours and photos, Directions and Call buttons, a small map and the hand-checked notes." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Each place, hand-checked notes and all.</p></li><li><picture><source srcset="/utah-eats/img/screen-map.webp" type="image/webp"><img src="/utah-eats/img/screen-map.png" alt="The Beehive Eats map around downtown Salt Lake City, with pins and numbered clusters and filter buttons for Utah picks and honors." width="480" height="1043" loading="lazy" decoding="async"></picture><p>The map, by guide.</p></li><li><picture><source srcset="/utah-eats/img/screen-redrock.webp" type="image/webp"><img src="/utah-eats/img/screen-redrock.png" alt="The hand-checked red rock country list in Beehive Eats, from Torrey and Boulder to Moab and Kanab." width="480" height="1043" loading="lazy" decoding="async"></picture><p>Red rock country, park to park.</p></li>
-    </ul>
-  </section>
   <section id="guides">
     <h2>Utah food guides</h2>
-    <p class="sub">The app's lists with enough places have their own page here, free to read.</p>
+    <p class="sub">Each list with enough places has its own page here, free to read.</p>
     <div class="grid2">
       <a class="card gc gc-classics" href="/utah-eats/salt-lake-city-classic-restaurants.html"><b>15</b><h3>Salt Lake classics</h3><p>15 hand-checked places that define Salt Lake City.</p></a><a class="card gc gc-redrock" href="/utah-eats/utah-red-rock-country-restaurants.html"><b>21</b><h3>Red rock country</h3><p>21 hand-checked places near the national parks.</p></a><a class="card gc gc-burgers" href="/utah-eats/utah-pastrami-burgers-fry-sauce.html"><b>5</b><h3>Pastrami burgers &amp; fry sauce</h3><p>5 hand-checked places for the Utah pastrami burger.</p></a><a class="card gc gc-islands" href="/utah-eats/salt-lake-pacific-islander-restaurants.html"><b>4</b><h3>Hawaiian &amp; Pacific Islander</h3><p>4 hand-checked places in the Salt Lake Valley.</p></a><a class="card gc gc-skitowns" href="/utah-eats/park-city-main-street-restaurants.html"><b>15</b><h3>Ski towns</h3><p>15 hand-checked places on Park City's Main Street.</p></a><a class="card gc gc-pies" href="/utah-eats/utah-pie-stops.html"><b>4</b><h3>Pie stops</h3><p>4 hand-checked places on the scenic byways.</p></a>
       
@@ -371,28 +335,28 @@
 
   <section id="pricing">
     <h2>Free, with no catch</h2>
-    <p class="sub">The app costs nothing, shows no ads and sells nothing inside, and there's no account to make. The lists ship inside the app, so they open right away and keep working when the signal drops out in the canyons.</p>
+    <p class="sub">Beehive Eats costs nothing, shows no ads and sells nothing, and there's no account to make. The guides and the search are open to anyone with a browser. The Eats Ranked app keeps a state's lists on the phone, so they still open when the signal drops out in the canyons.</p>
   </section>
 
   <section id="privacy">
-    <h2>What stays on your phone</h2>
-    <p class="sub">Beehive Eats collects nothing about you: no sign-in, no analytics, no ads. Location, if you turn it on, only puts the nearest places first, and your saved places are kept on the phone or iPad. The website has no cookies and no trackers. <a href="/utah-eats/privacy.html">The privacy policy</a> has the details.</p>
+    <h2>What stays in your browser</h2>
+    <p class="sub">Beehive Eats collects nothing about you: no sign-in, no analytics, no ads, no cookies and no trackers. Location, if you share it, only puts the nearest places first, and it is read inside your browser; the places you save are kept there too. <a href="/utah-eats/privacy.html">The privacy policy</a> has the details.</p>
   </section>
 
   <section id="faq">
     <h2>Questions</h2>
-    <details><summary>Is Beehive Eats free?</summary><p>Completely: no price, no ads, no in-app purchases and no account to create. It&#x27;s an iPhone and iPad app on its way to the App Store, with no Android version yet; until it&#x27;s out, the web search here works in any browser.</p></details><details><summary>Where do the lists come from?</summary><p>Two kinds of source. The Salt Lake classics, red rock country, pastrami burger, Pacific Islander, Park City, pie and oldest-places lists are our own research from fall 2026, with a 2025 or 2026 source or an official tourism listing behind each place. The wider directory of 6,168 restaurants starts from Overture Maps&#x27; open place data and keeps the kinds of listing that proved reliable in the states that publish official restaurant lists; Utah publishes none.</p></details><details><summary>Where can I get a pastrami burger?</summary><p>Our pastrami burger list has 5 hand-checked places in the Salt Lake Valley, from Crown Burgers downtown, where the chain began in 1978, to Yanni&#x27;s Greek Express in Sugar House. In the web search, the list puts the nearest first once you share your location.</p></details><details><summary>How do I check a Utah restaurant&#x27;s inspection?</summary><p>Each of Utah&#x27;s 13 local health departments inspects its own restaurants and publishes its reports only in its own search, and none posts a letter grade. So the app shows no inspection results: each place links to the list of health departments, and we compute no grade.</p></details><details><summary>Does it show which places serve alcohol?</summary><p>No. Utah&#x27;s Department of Alcoholic Beverage Services licenses the bars and restaurants that pour alcohol, but publishes no list we may read, so the app doesn&#x27;t say either way.</p></details><details><summary>Does it show ratings and reviews?</summary><p>Not from us. Tapping a place opens Apple Maps&#x27; own card inside the app, with Apple&#x27;s current ratings, hours, photos and directions. None of our lists is sorted by anyone&#x27;s rating.</p></details><details><summary>Does it need my location?</summary><p>No. Location only matters for putting the nearest places first. If you share it, it stays on your iPhone or iPad and never reaches us, and the app works fine without it. On this website, Near me reads your location inside your browser and nowhere else.</p></details><details><summary>A place has closed, or something&#x27;s wrong. How do I tell you?</summary><p>Write to nick@eatsranked.com with the place&#x27;s name, its town and what changed. Corrections ship with the next data update.</p></details>
+    <details><summary>Is Beehive Eats free?</summary><p>Completely: no price, no ads and no account to create. It&#x27;s a website, so it works in any browser, on any phone or computer. The same guide is in Eats Ranked for iPhone and iPad, coming soon to the App Store.</p></details><details><summary>Where do the lists come from?</summary><p>Two kinds of source. The Salt Lake classics, red rock country, pastrami burger, Pacific Islander, Park City, pie and oldest-places lists are our own research from fall 2026, with a 2025 or 2026 source or an official tourism listing behind each place. The wider directory of 6,168 restaurants starts from Overture Maps&#x27; open place data and keeps the kinds of listing that proved reliable in the states that publish official restaurant lists; Utah publishes none.</p></details><details><summary>Where can I get a pastrami burger?</summary><p>Our pastrami burger list has 5 hand-checked places in the Salt Lake Valley, from Crown Burgers downtown, where the chain began in 1978, to Yanni&#x27;s Greek Express in Sugar House. In the web search, the list puts the nearest first once you share your location.</p></details><details><summary>How do I check a Utah restaurant&#x27;s inspection?</summary><p>Each of Utah&#x27;s 13 local health departments inspects its own restaurants and publishes its reports only in its own search, and none posts a letter grade. So this site shows no inspection results: each place links to the list of health departments, and we compute no grade.</p></details><details><summary>Does it show which places serve alcohol?</summary><p>No. Utah&#x27;s Department of Alcoholic Beverage Services licenses the bars and restaurants that pour alcohol, but publishes no list we may read, so this site doesn&#x27;t say either way.</p></details><details><summary>Does it show ratings and reviews?</summary><p>Not from us. In the web search, each place links to Apple Maps, which has Apple&#x27;s current ratings, hours, photos and directions. None of our lists is sorted by anyone&#x27;s rating.</p></details><details><summary>Does it need my location?</summary><p>No. Location only matters for putting the nearest places first, and the search works fine without it. If you share it, Near me reads your location inside your browser and nowhere else; it never reaches us.</p></details><details><summary>A place has closed, or something&#x27;s wrong. How do I tell you?</summary><p>Write to nick@eatsranked.com with the place&#x27;s name, its town and what changed. Corrections ship with the next data update.</p></details>
   </section>
 
   <section id="download" class="final">
     <h2>Find your next pastrami burger</h2>
-    <p class="sub">The iPhone and iPad app is almost here, and it's free. Ask for early access.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Beehive%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a></div>
+    <p class="sub">Everything here works in your browser today. The same Utah guide is in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, one free app with the state guides inside, coming soon to the App Store.</p>
+    <div class="cta-row"><a class="btn" href="/utah-eats/explore/">Search Utah restaurants</a><a class="btn btn-ghost" href="https://eatsranked.com/#app" rel="noopener">About the Eats Ranked app</a></div>
   </section>
   </main>
   <footer>
     <nav aria-label="Footer">
-      <a href="/utah-eats/">Beehive Eats app</a>
+      <a href="/utah-eats/">Beehive Eats home</a>
       <a href="/utah-eats/explore/">Search Utah restaurants</a>
       <a href="/utah-eats/salt-lake-city-classic-restaurants.html">Salt Lake classics</a>
       <a href="/utah-eats/utah-red-rock-country-restaurants.html">Red rock country</a>
@@ -403,26 +367,15 @@
       <a href="/utah-eats/utah-michelin-james-beard-restaurants.html">MICHELIN &amp; James Beard</a>
       <a href="/utah-eats/utah-restaurant-inspections.html">Checking an inspection</a>
       <a href="/utah-eats/cities/">Cities and towns</a>
+      <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked app</a>
       <a href="/utah-eats/privacy.html">Privacy policy</a>
       <a href="/utah-eats/terms.html">Terms of use</a>
       <a href="mailto:nick@eatsranked.com">Email us</a>
     </nav>
     <p>Place data: hand-checked research by Beehive Eats (fall 2026); the MICHELIN Guide's 2026 Utah selection and the James Beard Foundation's awards, as facts; Overture Maps Foundation places (CDLA Permissive 2.0) and addresses (open address sources under permissive licenses, docs.overturemaps.org/attribution); map outlines © OpenStreetMap contributors, Overture Maps Foundation (ODbL). Not affiliated with or endorsed by the State of Utah, its Department of Health and Human Services or Department of Alcoholic Beverage Services, any county or local health department, Visit Utah or any tourism office, any restaurant or chain, Michelin or the James Beard Foundation. MICHELIN and the MICHELIN Guide are trademarks of Michelin; James Beard Foundation and James Beard Award are trademarks of the James Beard Foundation. Places open and close, so check before you go.</p>
-    <p>© 2026 Beehive Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, restaurant apps state by state.</p>
+    <p>© 2026 Beehive Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, free restaurant guides state by state.</p>
     <p>Created by <a href="https://work-with-nick.com/" rel="author">Nick Soderstrom</a>.</p>
   </footer>
 </div>
-<script>
-  // Once the App Store listing exists, paste its URL here (looks like https://apps.apple.com/app/id123456789).
-  // Every button switches from "Ask for early access" to "Download on the App Store" automatically (then use Apple's badge artwork,
-  // see store_button() in scripts/make-site.py). Also fill in the apple-itunes-app meta tag in <head> on every page, and put the
-  // MobileApplication "offers" back in the landing page's JSON-LD (re-run scripts/make-site.py after editing it there).
-  var APP_STORE_URL = "";
-  if (APP_STORE_URL) {
-    document.querySelectorAll(".store-btn").forEach(function (b) { b.href = APP_STORE_URL; b.rel = "noopener"; });
-    document.querySelectorAll(".store-label").forEach(function (l) { l.textContent = "Download on the App Store"; });
-    document.querySelectorAll(".store-note").forEach(function (n) { n.textContent = "Free for iPhone and iPad."; });
-  }
-</script>
 </body>
 </html>

@@ -2,18 +2,15 @@
 <html lang="en" data-base="/utah-eats">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YfPxYBJDc639ac4gHFGjFpJLVatKf6JcrBZeF/tuACM='; style-src 'sha256-wLye5lgC35y9srlzSlQQ9AJEAEC5d+ZHeLynVUl4WQM='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-K3BqXXs+oE3wQG3Q9Ss8AGFYmeLz6KAZ4gdY7wGWwU8='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moab Red Rock Country &amp; Restaurants | Beehive Eats</title>
-<meta name="description" content="In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free iPhone app coming soon.">
+<meta name="description" content="In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free on the web, no sign-in.">
 <link rel="canonical" href="https://nickstrom5.github.io/utah-eats/cities/moab.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#071d49">
-<!-- Smart App Banner: once the App Store Connect record exists, replace APP_ID with the numeric Apple ID and uncomment.
-<meta name="apple-itunes-app" content="app-id=APP_ID">
--->
 <meta property="og:title" content="Moab Red Rock Country &amp; Restaurants | Beehive Eats">
-<meta property="og:description" content="In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free iPhone app coming soon.">
+<meta property="og:description" content="In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free on the web, no sign-in.">
 <meta property="og:url" content="https://nickstrom5.github.io/utah-eats/cities/moab.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Beehive Eats">
@@ -24,7 +21,7 @@
 <meta property="og:image:alt" content="Beehive Eats: Pastrami burgers, pie &amp; red rock. Utah restaurants, with hand-checked Salt Lake classics, red rock country stops, pastrami burgers and pie.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Moab Red Rock Country &amp; Restaurants | Beehive Eats">
-<meta name="twitter:description" content="In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free iPhone app coming soon.">
+<meta name="twitter:description" content="In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free on the web, no sign-in.">
 <meta name="twitter:image" content="https://nickstrom5.github.io/utah-eats/og.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071D49'/%3E%3Crect x='13.1' y='14.7' width='2.9' height='19.8' fill='%23FFB81D'/%3E%3Crect x='16.6' y='10.9' width='2.9' height='23.7' fill='%23FFB81D'/%3E%3Crect x='20.0' y='12.8' width='2.9' height='21.8' fill='%23FFB81D'/%3E%3Crect x='23.5' y='9.0' width='2.9' height='25.6' fill='%23FFB81D'/%3E%3Crect x='26.9' y='12.2' width='2.9' height='22.4' fill='%23FFB81D'/%3E%3Crect x='30.4' y='9.6' width='2.9' height='25.0' fill='%23FFB81D'/%3E%3Crect x='33.9' y='15.4' width='2.9' height='19.2' fill='%23FFB81D'/%3E%3Cpolygon points='10.9,26.9 40.3,26.9 37.4,48.6 13.8,48.6' fill='%23AA0200'/%3E%3Crect x='39.7' y='41.0' width='13.4' height='9.0' fill='%23F7F3EA'/%3E%3Cellipse cx='46.4' cy='49.6' rx='6.7' ry='3.5' fill='%23F7F3EA'/%3E%3Cellipse cx='46.4' cy='41.3' rx='6.7' ry='3.5' fill='%23EE8C78'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="/utah-eats/favicon-32.png">
@@ -87,10 +84,6 @@
   .step { display: flex; gap: 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .step .n { flex: 0 0 32px; height: 32px; border-radius: 50%; background: var(--orange); color: var(--on-orange); font-weight: 800; display: grid; place-items: center; }
   .step p { margin: 4px 0 0; color: var(--ink2); }
-  .shots { display: flex; gap: 14px; overflow-x: auto; margin: 0 -20px; padding: 4px 20px 14px; scroll-snap-type: x proximity; list-style: none; }
-  .shots li { flex: 0 0 auto; width: 210px; scroll-snap-align: start; }
-  .shots img { display: block; width: 210px; height: auto; border-radius: 24px; border: 1px solid var(--rule); background: var(--surface2); }
-  .shots p { font-size: 14px; color: var(--muted); margin: 8px 2px 0; }
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px; }
   .card h3 { font: 400 19px/1.1 var(--head-font); letter-spacing: .01em; }
@@ -170,9 +163,9 @@
  "@context": "https://schema.org",
  "@type": "Article",
  "headline": "Moab restaurants: red-rock-country stops",
- "description": "In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free iPhone app coming soon.",
+ "description": "In Moab, Utah: 7 red-rock-country stops, plus 69 local places to eat on a searchable map. Checked in fall 2026. Free on the web, no sign-in.",
  "datePublished": "2026-11-05",
- "dateModified": "2026-11-05",
+ "dateModified": "2026-11-19",
  "inLanguage": "en",
  "mainEntityOfPage": "https://nickstrom5.github.io/utah-eats/cities/moab.html",
  "image": "https://nickstrom5.github.io/utah-eats/og.png",
@@ -263,8 +256,8 @@
   <section class="hero">
     <p class="kicker">Beehive Eats · Moab, Utah</p>
     <h1>Moab restaurants: red-rock-country stops</h1>
-    <p class="lede">What Moab has on our lists: 7 red-rock-country stops. Each hand-checked place had a 2025 or 2026 source when we looked in fall 2026. In all, Beehive Eats maps 69 restaurants, cafés, bars and bakeries in Moab, nearest first on your phone.</p>
-    <div class="cta-row"><a class="btn store-btn" href="mailto:nick@eatsranked.com?subject=Beehive%20Eats%20early%20access&amp;body=Send%20me%20the%20TestFlight%20link."><span class="store-label">Ask for early access</span></a><span class="pill store-note">The free Beehive Eats app for iPhone and iPad is on its way to the App Store.</span></div>
+    <p class="lede">What Moab has on our lists: 7 red-rock-country stops. Each hand-checked place had a 2025 or 2026 source when we looked in fall 2026. In all, Beehive Eats maps 69 restaurants, cafés, bars and bakeries in Moab, nearest first once you share your location.</p>
+    <div class="cta-row"><span class="pill">Free website. Also in <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked for iPhone and iPad</a>, coming soon to the App Store.</span></div>
   </section>
 <section id="redrock" aria-labelledby="h-redrock"><h2 id="h-redrock">Red rock country in Moab</h2><p class="sub">Each one checked in fall 2026 against a 2025–26 source. For all of Utah: <a href="/utah-eats/utah-red-rock-country-restaurants.html">21 red-rock-country stops</a>.</p><ol class="places"><li id="arches-thai-84532"><h3>Arches Thai</h3><p class="where">60 N 100 W, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">Thai food a block off Main Street.</p></li><li id="doughbird-84532"><h3>Doughbird</h3><p class="where">125 N Main St, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">Fried chicken and doughnuts on Main Street.</p></li><li id="jailhouse-cafe-84532"><h3>Jailhouse Cafe</h3><p class="where">101 N Main St, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">Breakfast in Moab&#x27;s old jailhouse.</p></li><li id="josie-wyatts-grille-84532"><h3>Josie Wyatt&#x27;s Grille</h3><p class="where">99 N 100 W, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">Steaks, prime rib and seafood on a patio at Hoodoo Moab.</p></li><li id="milts-stop-and-eat-84532"><h3>Milt&#x27;s Stop &amp; Eat</h3><p class="where">356 Millcreek Dr, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">A long-running Moab diner with grass-fed burgers.</p></li><li id="moab-garage-84532"><h3>Moab Garage</h3><p class="where">78 N Main St, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">Street tacos on Main Street.</p></li><li id="sabaku-sushi-84532"><h3>Sabaku Sushi</h3><p class="where">90 E Center St, Moab</p><p class="facts"><span class="tag">Red rock country</span></p><p class="note">Sushi in the desert, on Center Street.</p></li></ol></section>
 <section id="cuisines" aria-labelledby="h-cuisines"><h2 id="h-cuisines">What Moab eats</h2><p class="sub">Kinds of food among the 69 places we list in Moab, counted from open map data and the county lists.</p><table><thead><tr><th scope="col">Kind of place</th><th scope="col" class="n">Places</th></tr></thead><tbody><tr><td>Coffee &amp; Café</td><td class="n">11</td></tr><tr><td>Bakery &amp; Sweets</td><td class="n">9</td></tr><tr><td>Bar &amp; Pub</td><td class="n">7</td></tr><tr><td>Mexican</td><td class="n">7</td></tr><tr><td>Burgers</td><td class="n">4</td></tr><tr><td>Pizza</td><td class="n">4</td></tr><tr><td>Italian</td><td class="n">4</td></tr><tr><td>Steakhouse</td><td class="n">3</td></tr><tr><td>Breakfast &amp; Diner</td><td class="n">3</td></tr><tr><td>Thai</td><td class="n">3</td></tr></tbody></table></section>
@@ -272,7 +265,7 @@
   </main>
   <footer>
     <nav aria-label="Footer">
-      <a href="/utah-eats/">Beehive Eats app</a>
+      <a href="/utah-eats/">Beehive Eats home</a>
       <a href="/utah-eats/explore/">Search Utah restaurants</a>
       <a href="/utah-eats/salt-lake-city-classic-restaurants.html">Salt Lake classics</a>
       <a href="/utah-eats/utah-red-rock-country-restaurants.html">Red rock country</a>
@@ -283,26 +276,15 @@
       <a href="/utah-eats/utah-michelin-james-beard-restaurants.html">MICHELIN &amp; James Beard</a>
       <a href="/utah-eats/utah-restaurant-inspections.html">Checking an inspection</a>
       <a href="/utah-eats/cities/">Cities and towns</a>
+      <a href="https://eatsranked.com/#app" rel="noopener">Eats Ranked app</a>
       <a href="/utah-eats/privacy.html">Privacy policy</a>
       <a href="/utah-eats/terms.html">Terms of use</a>
       <a href="mailto:nick@eatsranked.com">Email us</a>
     </nav>
     <p>Place data: hand-checked research by Beehive Eats (fall 2026); the MICHELIN Guide's 2026 Utah selection and the James Beard Foundation's awards, as facts; Overture Maps Foundation places (CDLA Permissive 2.0) and addresses (open address sources under permissive licenses, docs.overturemaps.org/attribution); map outlines © OpenStreetMap contributors, Overture Maps Foundation (ODbL). Not affiliated with or endorsed by the State of Utah, its Department of Health and Human Services or Department of Alcoholic Beverage Services, any county or local health department, Visit Utah or any tourism office, any restaurant or chain, Michelin or the James Beard Foundation. MICHELIN and the MICHELIN Guide are trademarks of Michelin; James Beard Foundation and James Beard Award are trademarks of the James Beard Foundation. Places open and close, so check before you go.</p>
-    <p>© 2026 Beehive Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, restaurant apps state by state.</p>
+    <p>© 2026 Beehive Eats. Part of <a href="https://eatsranked.com/" rel="noopener">Eats Ranked</a>, free restaurant guides state by state.</p>
     <p>Created by <a href="https://work-with-nick.com/" rel="author">Nick Soderstrom</a>.</p>
   </footer>
 </div>
-<script>
-  // Once the App Store listing exists, paste its URL here (looks like https://apps.apple.com/app/id123456789).
-  // Every button switches from "Ask for early access" to "Download on the App Store" automatically (then use Apple's badge artwork,
-  // see store_button() in scripts/make-site.py). Also fill in the apple-itunes-app meta tag in <head> on every page, and put the
-  // MobileApplication "offers" back in the landing page's JSON-LD (re-run scripts/make-site.py after editing it there).
-  var APP_STORE_URL = "";
-  if (APP_STORE_URL) {
-    document.querySelectorAll(".store-btn").forEach(function (b) { b.href = APP_STORE_URL; b.rel = "noopener"; });
-    document.querySelectorAll(".store-label").forEach(function (l) { l.textContent = "Download on the App Store"; });
-    document.querySelectorAll(".store-note").forEach(function (n) { n.textContent = "Free for iPhone and iPad."; });
-  }
-</script>
 </body>
 </html>
